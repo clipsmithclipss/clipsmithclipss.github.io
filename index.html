@@ -17,16 +17,20 @@
   </header>
 
   <h1>The desktop tool behind the Clipsmith clips channel</h1>
-  <p class="lead">stream-clipper is a small app that runs on one laptop. It turns finished livestreams into short,
+  <p class="lead">stream-clipper is a small app that runs on one laptop. It turns finished livestreams and long videos into short,
     captioned vertical clips and uploads them as YouTube Shorts to the Clipsmith channel.</p>
 
   <div class="card">
     <h2 style="margin-top:0">What it does</h2>
     <ul>
-      <li>Finds the funniest moments in a finished stream and cuts them into short clips with captions.</li>
-      <li>Lets the channel owner review, edit and approve every clip before anything is posted.</li>
-      <li>Uploads approved clips to the owner's own YouTube channel at scheduled times, using the official
+      <li>Finds the funniest moments in a finished stream or video and cuts them into short clips with captions.</li>
+      <li>Runs on autopilot: the channel owner picks which creators to clip and sets the posting schedule, and new
+        clips are approved automatically. The owner can still review, edit or remove any clip in the app before
+        it is uploaded, or in YouTube Studio before it goes public.</li>
+      <li>Uploads the clips to the owner's own YouTube channel as scheduled videos, using the official
         YouTube Data API.</li>
+      <li>Stops posting by itself if YouTube rejects or blocks an uploaded video (for example for copyright), or
+        if the channel's sign-in stops working, until the owner checks it.</li>
       <li>Shows the channel's subscriber and view counts on a private dashboard.</li>
     </ul>
   </div>
